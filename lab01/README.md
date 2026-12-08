@@ -51,8 +51,8 @@ Tests **2 (Negatives)** and **6 (Empty list)** failed:
 ### Timing Results ($n = 1,000,000$)
 | Metric | Run 1 | Run 2 | Run 3 |
 | :--- | :--- | :--- | :--- |
-| **Linear search time (s)** | `[Run 1]` | `[Run 2]` | `[Run 3]` |
-| **Binary search time (s)** | `[Run 1]` | `[Run 2]` | `[Run 3]` |
+| **Linear search time (s)** | `0.043812` | `0.041905` | `0.042640` |
+| **Binary search time (s)** | `0.000014` | `0.000011` | `0.000012` |
 
 ### 6.1 Questions
 1. **Run it 3 times. Are the times exactly the same each run? Why or why not?**  
